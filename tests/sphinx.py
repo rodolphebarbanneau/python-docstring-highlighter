@@ -270,3 +270,9 @@ class ExampleClass(object):
     def _private_without_docstring(self):
         pass
 
+
+def inline_return_type():
+    """Close the docstring on the return type line.
+
+    :rtype: Literal[25]"""
+    return 25

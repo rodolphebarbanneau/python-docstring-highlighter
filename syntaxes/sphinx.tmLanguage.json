@@ -23,7 +23,7 @@
           "name": "punctuation.definition.tag.end.docstring.python, docstring.variable.end.sphinx.python"
         }
       },
-      "match": "(?:^\\s*)(:)(\\w+)(?:(\\s|(?:.*\\s))?((?:\\*\\*|\\*|_)?\\w*(?:\\[.*\\])?)?)((?:=[^:]+)?:(?:(?:(?<=:rtype:)\\s.*)|(?=\\s)))",
+      "match": "(?:^\\s*)(:)(\\w+)(?:(\\s|(?:.*\\s))?((?:\\*\\*|\\*|_)?\\w*(?:\\[.*\\])?)?)((?:=[^:]+)?:(?:(?:(?<=:rtype:)\\s(?:(?!\"{3}|'{3}).)*)|(?=\\s)))",
       "name": "docstring.variable.sphinx.python"
     },
 		{
